@@ -24,7 +24,7 @@
 <body>
     <div class="header">
         <h1>Privacy Policy</h1>
-        <p>Last updated: April 2026</p>
+        <p>Last updated: November 28, 2026</p>
     </div>
 
     <div class="content">
@@ -35,7 +35,15 @@
 
         <div class="app-section">
             <h3>OnDevice LLM — Offline AI Chat</h3>
-            <p><strong>No data collected.</strong> All AI inference runs locally on your device. Your conversations, system prompts, and model usage are never transmitted to any server. The app has no network-connected backend. Model files are downloaded directly from HuggingFace to your device.</p>
+            <p><strong>No third-party AI service.</strong> All AI processing in OnDevice LLM, including chat, image understanding and voice transcription, runs on your device. Your prompts, responses, images, audio and files never leave your device. The app uses no cloud AI service and does not use the OpenAI API.</p>
+    <p>The app connects to the internet only for the following:</p>
+    <ul>
+      <li><strong>Model downloads</strong> — when you choose a model, its files are downloaded directly from Hugging Face (or a mirror). Only the model search term and the file request are sent, never your content.</li>
+      <li><strong>Anonymous usage analytics</strong> — via Mixpanel: event names and counts (for example, which features are used and how long a message is) tied to a random identifier. No conversation content is ever included. This data is not linked to your identity and is not used for tracking.</li>
+      <li><strong>Gift links</strong> — if you send or redeem a gift, our own server at ondevicellm.app receives the referral code, a random anonymous identifier and the App Store signed transaction, to verify the gift. No account and no chat content.</li>
+      <li><strong>App Store update check</strong> — the app asks the App Store whether a newer version is available.</li>
+    </ul>
+    <p>Purchases are processed by Apple; we do not receive your payment details.</p>
         </div>
 
         <div class="app-section">
@@ -63,8 +71,8 @@
         <h2>Third-Party Services</h2>
         <p>Some apps integrate third-party services:</p>
         <ul>
-            <li><strong>OpenAI API</strong> — for AI generation features. Subject to <a href="https://openai.com/privacy" style="color:#3182f6">OpenAI's privacy policy</a>.</li>
-            <li><strong>Mixpanel</strong> — anonymized analytics. No PII transmitted.</li>
+            <li><strong>OpenAI API</strong> — used by Prompt Pilot, MeetMind and some of our other apps for AI generation features. Not used by OnDevice LLM. Subject to <a href="https://openai.com/privacy" style="color:#3182f6">OpenAI's privacy policy</a>.</li>
+            <li><strong>Mixpanel</strong> — anonymized usage analytics (OnDevice LLM, Prompt Pilot and other apps). No PII transmitted.</li>
             <li><strong>Apple App Store</strong> — for purchases and subscription management.</li>
             <li><strong>HuggingFace</strong> — model downloads for OnDevice LLM (direct download, no account required).</li>
         </ul>
